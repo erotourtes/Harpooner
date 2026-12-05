@@ -15,10 +15,8 @@ internal suspend fun openFileInEditor(project: Project, file: VirtualFile): Unit
         NavigationRequest.sourceNavigationRequest(project, file, -1)
     } ?: error("Cannot create a navigation request for ${file.path}")
 
-    // Await navigation outside the read action. The explicit 262 overload is also retained in 263.
     project.serviceAsync<NavigationService>().navigate(
         request,
         NavigationOptions.requestFocus().preserveCaret(true),
-        null,
     )
 }

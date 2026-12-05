@@ -186,7 +186,10 @@ idea {
 
 tasks {
     test {
-        useJUnitPlatform()
+        useJUnitPlatform {
+            // Unit tests use Jupiter; run the SDK's JUnit 4 tests via intTestTask.
+            includeEngines("junit-jupiter")
+        }
     }
 }
 

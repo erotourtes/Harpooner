@@ -4,6 +4,11 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Require IntelliJ Platform 2026.3 (build 263); target IntelliJ IDEA 2026.3.1.
+- Replace the deprecated navigation overload with the public API.
+
 ## [1.4.3] - 2026-10-28
 
 ### Changed
