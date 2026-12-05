@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [1.4.4] - 2026-12-05
+
 ### Changed
 
 - Require IntelliJ Platform 2026.3 (build 263); target IntelliJ IDEA 2026.3.1.
@@ -28,7 +30,7 @@
 
 ### Changed
 
-- Plugin service public methods use coroutines 
+- Plugin service public methods use coroutines
 
 ## [1.4.1] - 2025-12-30
 
